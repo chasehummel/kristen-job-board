@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-05",
+  "checked": "2026-12-05",
+  "title": "One new LA role: Team One Account Executive",
+  "intro": "One new LA role today: an Account Executive job at Team One (Publicis Groupe), the agency behind the Experiential role you liked. It's hybrid. Your earlier LA picks below are all still open.",
+  "sections": [
+    {
+      "key": "new",
+      "title": "New today",
+      "intro": "Verified live Dec 5 on LinkedIn."
+    },
+    {
+      "key": "earlier",
+      "title": "Still open in LA",
+      "intro": "Spot-checked live this morning."
+    }
+  ],
+  "notes": [
+    "Today's search covered SMCP, CHANEL, L'Oréal, LVMH (Sephora, Dior, Louis Vuitton, Bvlgari and more), Kering, Coty, Clarins, Pernod Ricard, Moët Hennessy, Accor, Westfield, the Publicis and Havas agencies, Ipsos, and LinkedIn listings across the LA area.",
+    "SMCP Group: Greenhouse shows 28 US/Canada openings. LA-area openings are boutique roles only (Sandro Beverly Drive and South Coast Plaza). No marketing, brand, or partnerships roles.",
+    "Also seen but skipped: a Commercial Marketing Coordinator at Universal Music Group in LA (mostly admin support, $37.3k–$55k, and only a loose French tie), CHANEL visual merchandising roles, a Sephora asset protection role, and a Saatchi & Saatchi Health Account Supervisor in Irvine."
+  ],
+  "jobs": [
+    {
+      "number": 74,
+      "section": "new",
+      "rank": 1,
+      "title": "Account Executive",
+      "company": "Team One (Publicis Groupe)",
+      "url": "https://www.linkedin.com/jobs/view/account-executive-at-team-one-4497591178",
+      "location": "Los Angeles, CA",
+      "work_arrangement": "Hybrid (the posting says Team One has a hybrid work schedule)",
+      "salary": "$60.8k–$89.6k",
+      "posted_label": "Listed on LinkedIn",
+      "posted": "2026-12-04",
+      "posted_extra": "applications anticipated to close Jan 4, 2027",
+      "french_tie": "Team One is part of Publicis Groupe (Paris HQ). Its clients include Moët Hennessy.",
+      "travel": "Not mentioned in the posting",
+      "why": "An agency account role at Team One, the LA agency behind the Experiential job you liked (#57). You'd be the day-to-day lead on Lexus regional marketing, working with clients and internal teams to get campaigns out on time, reviewing creative, and mentoring assistant account executives. It also covers local digital, print, and experiential materials. Your AE strengths in client relationships and keeping lots of moving parts on track carry over directly, and it's hybrid. One catch: the work leans heavily on paid social (mostly Meta), which you've said isn't your favorite.",
+      "stretch": true,
+      "stretch_note": "Prefers 3–5 years in advertising, marketing, or account management (ideally at an ad agency) plus paid social experience.",
+      "image": {
+        "src": "assets/img/team-one.png",
+        "kind": "logo",
+        "bg": "#ffffff",
+        "source": "https://www.teamone-usa.com/ (site header logo)"
+      }
+    },
+    {
+      "number": 6,
+      "section": "earlier",
+      "rank": 2,
+      "title": "Fragrance & Beauty Account Executive, Los Angeles",
+      "company": "CHANEL",
+      "url": "https://www.linkedin.com/jobs/view/account-executive-los-angeles-at-chanel-4463552202",
+      "location": "Los Angeles, CA",
+      "salary": "$92.4k–$125.7k base + variable pay",
+      "french_tie": "CHANEL is a French maison (Paris).",
+      "travel": "The posting lists 25–30% travel; it doesn't say international.",
+      "why": "Still open. Brand-side retail-partner account role at a French luxury house; home-office based.",
+      "stretch": true,
+      "stretch_note": "Asks for 5+ years.",
+      "from_earlier": true,
+      "work_arrangement": "Home-office based, 25–30% travel",
+      "posted": "2026-09-30",
+      "status": "You asked for a tailored resume (sent Nov 1).",
+      "image": {
+        "kind": "monogram",
+        "text": "CHANEL",
+        "bg": "#0b0b0b",
+        "fg": "#ffffff",
+        "spaced": true
+      }
+    },
+    {
+      "number": 71,
+      "section": "earlier",
+      "rank": 3,
+      "title": "Associate Client Operations Manager",
+      "company": "Saatchi & Saatchi (Publicis Groupe)",
+      "url": "https://www.linkedin.com/jobs/view/associate-client-operations-manager-at-saatchi-us-4492849572",
+      "location": "El Segundo, CA",
+      "salary": "$50.1k–$70.8k",
+      "posted_label": "Listed on LinkedIn",
+      "posted": "2026-11-20",
+      "posted_extra": "applications anticipated to close Jan 4, 2027",
+      "french_tie": "Saatchi & Saatchi is part of Publicis Groupe (Paris HQ).",
+      "travel": "Not mentioned in the posting",
+      "why": "A client-services role at a major ad agency: you'd run campaigns from brief to delivery and keep the account, creative, media, strategy, and production teams in sync. It builds on your AE skills in managing clients, juggling deadlines, and communicating clearly, and it's a realistic way into agency marketing work. It leans toward project management more than brand strategy. The posting prefers vehicle or similar-scale client experience and doesn't say whether it's hybrid.",
+      "stretch": true,
+      "stretch_note": "Asks for 3–4 years of project or account management at an ad agency.",
+      "image": {
+        "kind": "monogram",
+        "text": "SAATCHI & SAATCHI",
+        "sub": "Publicis Groupe",
+        "bg": "#111111",
+        "fg": "#ffffff",
+        "spaced": true
+      },
+      "from_earlier": true
+    },
+    {
+      "number": 73,
+      "section": "earlier",
+      "rank": 4,
+      "title": "Media Planner",
+      "company": "Team One (Publicis Groupe)",
+      "url": "https://www.linkedin.com/jobs/view/media-planner-at-team-one-4497120460",
+      "location": "Los Angeles, CA",
+      "salary": "$72.4k–$75k",
+      "posted_label": "Listed on LinkedIn",
+      "posted": "2026-12-03",
+      "french_tie": "Team One is part of Publicis Groupe (Paris HQ). Its clients include Moët Hennessy.",
+      "travel": "The posting says some travel may be required for client and agency meetings; it doesn't say international.",
+      "why": "Still open. Team One's media team for the Lexus Dealer Association: regional media plans and budgets, with some client presentations.",
+      "stretch": true,
+      "stretch_note": "Asks for at least 2 years of media planning \"or transferable experience\", plus media tools like MediaOcean or Prisma.",
+      "image": {
+        "src": "assets/img/team-one.png",
+        "kind": "logo",
+        "bg": "#ffffff",
+        "source": "https://www.teamone-usa.com/ (site header logo)"
+      },
+      "from_earlier": true
+    },
+    {
+      "number": 72,
+      "section": "earlier",
+      "rank": 5,
+      "title": "Account Executive, West Coast",
+      "company": "Bvlgari (LVMH)",
+      "url": "https://www.linkedin.com/jobs/view/account-executive-west-coast-at-bvlgari-4497007216",
+      "location": "Los Angeles Metropolitan Area",
+      "salary": "$140k–$150k base + annual bonus",
+      "posted_label": "Listed on LinkedIn",
+      "posted": "2026-12-02",
+      "french_tie": "Bvlgari is an LVMH maison (LVMH is headquartered in Paris).",
+      "travel": "The posting requires travel at least 60% of the time; it doesn't say international.",
+      "why": "Still open. Brand-side account role managing Bvlgari's West Coast retail partners, much like the CHANEL job you liked.",
+      "stretch": true,
+      "stretch_note": "Asks for 7+ years in a similar role, requires specialty-store account experience, and at least 60% travel.",
+      "image": {
+        "kind": "monogram",
+        "text": "BVLGARI",
+        "sub": "LVMH",
+        "bg": "#111111",
+        "fg": "#ffffff",
+        "spaced": true
+      },
+      "from_earlier": true
+    },
+    {
+      "number": 70,
+      "section": "earlier",
+      "rank": 6,
+      "title": "Associate, Creator Management",
+      "company": "Influential (Publicis Groupe)",
+      "url": "https://www.linkedin.com/jobs/view/associate-creator-management-at-influential-4492506882",
+      "location": "Los Angeles, CA",
+      "salary": "$50k–$60k",
+      "posted_label": "Listed on LinkedIn",
+      "posted": "2026-11-19",
+      "posted_extra": "applications anticipated to close Jan 9, 2027",
+      "french_tie": "Influential is part of Publicis Groupe (Paris HQ).",
+      "travel": "Not mentioned in the posting",
+      "why": "The entry-level version of the Influential creator roles you asked resumes for (#55 Specialist, #69 Manager). Influential connects brands with creators through its Captiv8 platform, and an Associate on the Creator Management team would be the most realistic way in, with no stretch on years. It's a pure creator job, which you said is lower on your list, and the pay is below the Specialist level, so weigh it against #58 Client Management. The LinkedIn listing only shows the company overview and pay, not the day-to-day duties.",
+      "stretch": false,
+      "image": {
+        "src": "assets/img/influential.png",
+        "kind": "photo",
+        "source": "https://influential.co/ (og:image)"
+      },
+      "from_earlier": true
+    }
+  ]
+}
