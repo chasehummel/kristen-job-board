@@ -28,3 +28,5 @@ Added 2026-10-20: lactalis.svg from https://www.lactalis.com/ (site header logo,
 
 Added 2026-10-26: opella.svg from https://www.opella.com/en (site header logo, "Opella logo.svg" on Opella's DAM; cream-colored, shown on a dark tile).
 Added 2026-10-27: team-one.png from https://www.teamone-usa.com/ (site header logo on Squarespace CDN, black on transparent; shown on a white tile).
+
+Added 2026-12-21: biologique-recherche.svg from https://www.biologique-recherche.com/ (site header logo, /cdn/shop/files/logo_blue.svg on the brand Shopify CDN; navy on transparent, shown on a white tile).
