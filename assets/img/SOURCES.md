@@ -31,3 +31,6 @@ Added 2026-10-27: team-one.png from https://www.teamone-usa.com/ (site header lo
 
 Added 2026-12-21: biologique-recherche.svg from https://www.biologique-recherche.com/ (site header logo, /cdn/shop/files/logo_blue.svg on the brand Shopify CDN; navy on transparent, shown on a white tile).
 - `wme.svg` — WME header logo from https://www.wmeagency.com/ (2026-12-28)
+- `caa.svg` — CAA logo from https://www.caa.com/ (white, shown on a dark tile) (2026-12-29)
+- `diptyque.svg` — Diptyque logo from https://us.diptyqueparis.com/en-us (2026-12-29)
+- `uta.svg` — UTA logo from https://www.unitedtalent.com/ (2026-12-29)
