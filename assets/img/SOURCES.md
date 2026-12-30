@@ -34,3 +34,4 @@ Added 2026-12-21: biologique-recherche.svg from https://www.biologique-recherche
 - `caa.svg` — CAA logo from https://www.caa.com/ (white, shown on a dark tile) (2026-12-29)
 - `diptyque.svg` — Diptyque logo from https://us.diptyqueparis.com/en-us (2026-12-29)
 - `uta.svg` — UTA logo from https://www.unitedtalent.com/ (2026-12-29)
+- `sony-music-publishing.png` — Sony Music Publishing logo from https://www.sonymusicpub.com/en/ (white, shown on a dark tile) (2026-12-30)
