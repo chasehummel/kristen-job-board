@@ -35,3 +35,4 @@ Added 2026-12-21: biologique-recherche.svg from https://www.biologique-recherche
 - `diptyque.svg` — Diptyque logo from https://us.diptyqueparis.com/en-us (2026-12-29)
 - `uta.svg` — UTA logo from https://www.unitedtalent.com/ (2026-12-29)
 - `sony-music-publishing.png` — Sony Music Publishing logo from https://www.sonymusicpub.com/en/ (white, shown on a dark tile) (2026-12-30)
+- `danny-wimmer-presents.png` — Danny Wimmer Presents header logo from https://www.dannywimmerpresents.com/ (shown on a dark tile) (2026-12-31)
