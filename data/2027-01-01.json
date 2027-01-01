@@ -1,0 +1,408 @@
+{
+  "date": "2027-01-01",
+  "checked": "2027-01-01",
+  "title": "9 new LA roles in partnerships, accounts, and entertainment marketing",
+  "intro": "Happy New Year! Today's LA openings focus on brand partnerships, client accounts, and entertainment and music marketing, including entry-level ways into CAA and UTA. Several require on-site work, which is noted on each card.",
+  "sections": [
+    {
+      "key": "new",
+      "title": "New today",
+      "intro": "Verified live Jan 1, 2027."
+    },
+    {
+      "key": "earlier",
+      "title": "From earlier",
+      "intro": "The talent and partnerships roles emailed to you on Dec 31, now on the board. Confirmed live again on Jan 1, 2027."
+    }
+  ],
+  "notes": [
+    "SMCP Group: Greenhouse shows 31 openings; LA-area roles remain boutique retail and store management. No LA marketing, brand, or partnerships roles.",
+    "Your CAA Account Manager - Brand Consulting application is due January 11, 2027.",
+    "Today's search was partly limited by rate limits on LinkedIn and some Workday career sites."
+  ],
+  "jobs": [
+    {
+      "number": 106,
+      "rank": 1,
+      "title": "Brand Collaborations Manager",
+      "company": "DNAM Brands",
+      "url": "https://jobs.lever.co/silhouette/63bed0d5-4706-4720-9fdc-ac80e931dd7a",
+      "location": "Beverly Hills, CA",
+      "work_arrangement": "On-site",
+      "why": "At a family-owned fashion company behind brands like Von Dutch and Ed Hardy, you'd find partners, artists, and agencies and take collaborations from proposal and negotiation through launch. It's very close to the brand-partnership work in the CAA job, and builds on your client relationship and negotiation experience.",
+      "stretch": true,
+      "stretch_note": "Asks for 3+ years in brand partnerships, collaborations, licensing, business development, or related marketing functions, with demonstrated experience taking partnerships from outreach to launch.",
+      "french_tie": "Non-French company (DNAM Brands); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "travel": "Not mentioned in the posting",
+      "section": "new",
+      "image": {
+        "src": "assets/img/dnam-brands.png",
+        "kind": "logo",
+        "bg": "#111111",
+        "source": "https://dnambrands.com/ (logo)"
+      }
+    },
+    {
+      "number": 107,
+      "rank": 2,
+      "title": "Account Manager",
+      "company": "BuzzFeed",
+      "url": "https://job-boards.greenhouse.io/buzzfeed/jobs/8499544",
+      "location": "Los Angeles, CA (also listed: New York, NY)",
+      "salary": "$70,000–$80,000/yr",
+      "posted": "2026-12-18",
+      "why": "You'd be the primary client contact on BuzzFeed's Client Partnerships team, creating proposals, running campaigns, and promoting renewals across entertainment, food, and pop culture. This is a natural switch from your Gartner account management work, though the campaigns are advertising-focused.",
+      "stretch": true,
+      "stretch_note": "Mild stretch: asks for 2+ years at a publisher, media, or creative agency managing a brand's digital advertising strategy, creative development, and/or buying.",
+      "french_tie": "Non-French company (BuzzFeed); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "travel": "Not mentioned in the posting",
+      "section": "new",
+      "image": {
+        "src": "assets/img/buzzfeed.png",
+        "kind": "logo",
+        "bg": "#ffffff",
+        "source": "https://www.buzzfeed.com/ (site icon)"
+      }
+    },
+    {
+      "number": 108,
+      "rank": 3,
+      "title": "Senior Account Coordinator",
+      "company": "Moonbug Entertainment",
+      "url": "https://www.entertainmentcareers.net/moonbug-entertainment/senior-account-coordinator/job/532217/",
+      "location": "Los Angeles, CA",
+      "work_arrangement": "On-site",
+      "salary": "$70,000–$85,000/yr",
+      "posted": "2026-09-23",
+      "why": "You'd manage day-to-day relationships with brand partners and take their campaigns from handoff through delivery across Moonbug's global entertainment properties, including Roblox sponsorships. The account-management core matches your Gartner experience. On-site, full time.",
+      "stretch": true,
+      "stretch_note": "Asks for 3–5 years of account management or client-facing experience within the media industry, and strongly prefers deep YouTube channel management experience.",
+      "french_tie": "Non-French company (Moonbug Entertainment); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "travel": "Not mentioned in the posting",
+      "section": "new",
+      "image": {
+        "src": "assets/img/moonbug.jpg",
+        "kind": "logo",
+        "bg": "#ffffff",
+        "source": "https://www.moonbug.com/ (site icon)"
+      },
+      "posted_extra": "listing expires Jan 9, 2027"
+    },
+    {
+      "number": 109,
+      "rank": 4,
+      "title": "Senior Account Executive, Partnerships",
+      "company": "Insomniac Events (Live Nation)",
+      "url": "https://livenation.wd503.myworkdayjobs.com/InsomniacExternalSite/job/Calabasas-CA-USA/Insomniac---Senior-Account-Executive--Partnerships_JR-90239",
+      "location": "Calabasas, CA",
+      "work_arrangement": "Not remote; open-concept office and event locations",
+      "salary": "$100,000–$120,000/yr",
+      "travel": "Travel to festivals/events as needed",
+      "why": "You'd pitch, negotiate, and manage brand sponsorships for music festivals and nightlife events. Your Gartner sales and contract negotiation experience applies, but this is a senior sponsorship-sales role with revenue goals and some nights and weekends.",
+      "stretch": true,
+      "stretch_note": "Asks for 4+ years in sponsorship sales, brand partnerships, media sales, experiential marketing, music, sports, or entertainment, plus a proven track record of closing high-value sponsorship deals.",
+      "french_tie": "Non-French company (Insomniac Events (Live Nation)); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "section": "new",
+      "image": {
+        "src": "assets/img/insomniac.svg",
+        "kind": "logo",
+        "bg": "#ffffff",
+        "source": "https://www.insomniac.com/ (logo)"
+      }
+    },
+    {
+      "number": 110,
+      "rank": 5,
+      "title": "Brand Consulting Group Assistant, Entertainment Advisory",
+      "company": "CAA",
+      "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Brand-Consulting-Group-Assistant--Entertainment-Advisory_JR9642",
+      "location": "Los Angeles, CA",
+      "work_arrangement": "On-site",
+      "salary": "$20–$22 (as listed)",
+      "posted": "2026-12-16",
+      "why": "An entry point into CAA Brand Consulting, the department behind the role you found. You'd research clients and partnerships, prepare briefings and decks, and coordinate client and talent meetings. It's mainly administrative support; apply by January 11, 2027.",
+      "stretch": false,
+      "french_tie": "Non-French company (CAA); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "travel": "Not mentioned in the posting",
+      "section": "new",
+      "image": {
+        "src": "assets/img/caa.svg",
+        "kind": "logo",
+        "bg": "#000000",
+        "source": "https://www.caa.com/ (logo, /themes/custom/caa/logo.svg)"
+      }
+    },
+    {
+      "number": 111,
+      "rank": 6,
+      "title": "Marketing Campaign Specialist",
+      "company": "Insomniac Events (Live Nation)",
+      "url": "https://www.entertainmentcareers.net/insomniac/marketing-specialist/job/538801/",
+      "location": "Calabasas, CA",
+      "work_arrangement": "In-office in Calabasas and at events; not remote",
+      "salary": "$60,000–$75,000/yr",
+      "posted": "2026-12-18",
+      "travel": "Must be willing to frequently work and travel to events during evening and weekend hours",
+      "why": "You'd plan and run full marketing campaigns for Insomniac's branded shows and festivals, from development through on-site execution and post-event reporting. It's a music and live-events marketing role that fits the cultural experiences you've said you enjoy.",
+      "stretch": true,
+      "stretch_note": "Asks for 2+ years of professional marketing experience, strong knowledge of electronic music, and a track record independently running high-volume campaigns.",
+      "french_tie": "Non-French company (Insomniac Events (Live Nation)); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "section": "new",
+      "image": {
+        "src": "assets/img/insomniac.svg",
+        "kind": "logo",
+        "bg": "#ffffff",
+        "source": "https://www.insomniac.com/ (logo)"
+      },
+      "posted_extra": "listing expires Jan 27, 2027"
+    },
+    {
+      "number": 112,
+      "rank": 7,
+      "title": "Jr. Manager, International Marketing",
+      "company": "Warner Music Group",
+      "url": "https://www.entertainmentcareers.net/warner-music-group/junior-manager-international-marketing/job/535750/",
+      "location": "Los Angeles, CA",
+      "salary": "$72,384–$72,500/yr",
+      "posted": "2026-11-09",
+      "travel": "Accompany artists on international promotion trips; promo trips to Europe, Asia, Australia, Latin America, Canada",
+      "why": "You'd help build Warner Records artists' careers outside the US through international marketing and commerce campaigns, working with affiliates around the world. It combines global brand work with the music side of your background.",
+      "stretch": true,
+      "stretch_note": "Asks for 2–3+ years of professional experience in music marketing, preferably international, and in-depth knowledge of social media platforms and streaming analytics.",
+      "french_tie": "Non-French company (Warner Music Group); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "section": "new",
+      "image": {
+        "src": "assets/img/warner-music-group.png",
+        "kind": "logo",
+        "bg": "#ffffff",
+        "source": "https://www.wmg.com/ (site icon)"
+      },
+      "posted_extra": "listing expires Jan 23, 2027"
+    },
+    {
+      "number": 113,
+      "rank": 8,
+      "title": "Experiential Marketing Coordinator",
+      "company": "Universal Pictures",
+      "url": "https://www.entertainmentcareers.net/universal-pictures/experiential-marketing-coordinator/job/537090/",
+      "location": "Universal City, CA",
+      "work_arrangement": "Hybrid (minimum 4 days in office)",
+      "salary": "$55,000–$65,000/yr",
+      "posted": "2026-12-02",
+      "travel": "Travel as needed to support experiential activations and events",
+      "why": "An earlier-career role helping plan and run experiential campaigns and events for Universal Pictures, supporting a VP and coordinating vendors. Your concert and event planning background fits, but the posting requires at least four days a week in the office plus some evenings and weekends.",
+      "stretch": true,
+      "stretch_note": "Mild stretch: requires a minimum of 1 year of experience in the entertainment industry.",
+      "french_tie": "Non-French company (Universal Pictures); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "section": "new",
+      "image": {
+        "src": "assets/img/universal-pictures.svg",
+        "kind": "logo",
+        "bg": "#111111",
+        "source": "https://www.universalpictures.com/ (logo, white on dark tile)"
+      },
+      "posted_extra": "listing expires Jan 11, 2027"
+    },
+    {
+      "number": 114,
+      "rank": 9,
+      "title": "Assistant, Comedy Tour Marketing",
+      "company": "United Talent Agency (UTA)",
+      "url": "https://jobs.ashbyhq.com/united-talent-agency/fc34b61e-62c4-4434-8e53-cb1a1c95b2a3",
+      "location": "Los Angeles, CA",
+      "work_arrangement": "On-site",
+      "posted": "2026-12-22",
+      "why": "An entry-level way into UTA's tour marketing team, supporting an executive with marketing and ticketing campaigns for comedy clients and coordinating with agents and promoters. Much of the work is administrative, and the role asks for only 1+ year of experience.",
+      "stretch": false,
+      "french_tie": "Non-French company (UTA); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "travel": "Not mentioned in the posting",
+      "section": "new",
+      "image": {
+        "src": "assets/img/uta.svg",
+        "kind": "logo",
+        "bg": "#ffffff",
+        "source": "https://www.unitedtalent.com/ (logo-dark.svg on UTA's Contentful CDN)"
+      }
+    },
+    {
+      "number": 98,
+      "rank": 10,
+      "title": "Celebrity Brand Partnerships Associate",
+      "company": "Focused Artists Branding (FAB)",
+      "url": "https://www.entertainmentcareers.net/focused-artists-branding/celebrity-brand-partnerships-associate/job/537041/",
+      "location": "Studio City, Los Angeles, CA",
+      "french_tie": "Non-French company (Focused Artists Branding (FAB)); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "travel": "Not mentioned in the posting",
+      "why": "At a boutique agency representing celebrities across entertainment, music, TV, and film, you'd pitch talent to brands and take endorsement and licensing deals from outreach through execution. The listing expires January 10, 2027.",
+      "stretch": true,
+      "stretch_note": "Requires at least 2 years of entertainment, agency, advertising/marketing, or related experience.",
+      "section": "earlier",
+      "from_earlier": true,
+      "image": {
+        "src": "assets/img/focused-artists-branding.png",
+        "kind": "logo",
+        "bg": "#111111",
+        "source": "https://focusedartistsbranding.com/ (logo, cream on dark tile)"
+      }
+    },
+    {
+      "number": 99,
+      "rank": 11,
+      "title": "Specialist, Sports & Media Partnerships",
+      "company": "Snap Inc.",
+      "url": "https://careers.snap.com/job?id=R0047760",
+      "location": "Los Angeles, CA (also listed: New York, NY)",
+      "work_arrangement": "Hybrid (4+ days in office)",
+      "salary": "$89,000–$133,000/yr",
+      "french_tie": "Non-French company (Snap Inc.); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "travel": "Not mentioned in the posting",
+      "why": "You'd support relationships with leagues, teams, athletes, and media companies and help run partnerships around major sports and culture moments. Asks for 2+ years in areas including partnerships or account management.",
+      "stretch": false,
+      "section": "earlier",
+      "from_earlier": true,
+      "image": {
+        "src": "assets/img/snap.svg",
+        "kind": "logo",
+        "bg": "#ffffff",
+        "source": "https://www.snap.com/ (logo)"
+      }
+    },
+    {
+      "number": 100,
+      "rank": 12,
+      "title": "Partnership Marketing Coordinator, Warped Tour",
+      "company": "Insomniac Events (Live Nation)",
+      "url": "https://livenation.wd503.myworkdayjobs.com/InsomniacExternalSite/job/Calabasas-CA-USA/Partnership-Marketing-Coordinator--Warped-Tour_JR-89797",
+      "location": "Calabasas, CA",
+      "work_arrangement": "Open-concept office and on-site music events",
+      "salary": "$22–$26/hr",
+      "french_tie": "Non-French company (Insomniac Events (Live Nation)); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "travel": "Travel to events to support content capture and client relations",
+      "why": "An earlier-career role (1–3 years) coordinating sponsorship activations and managing relationships with brand partners at live music events, including evenings and weekends.",
+      "stretch": false,
+      "section": "earlier",
+      "from_earlier": true,
+      "image": {
+        "src": "assets/img/insomniac.svg",
+        "kind": "logo",
+        "bg": "#ffffff",
+        "source": "https://www.insomniac.com/ (logo)"
+      }
+    },
+    {
+      "number": 101,
+      "rank": 13,
+      "title": "Associate, Partnership Marketing",
+      "company": "LA28 Olympic & Paralympic Games",
+      "url": "https://job-boards.greenhouse.io/la28careers/jobs/8239330003",
+      "location": "Downtown Los Angeles, CA",
+      "work_arrangement": "On-site",
+      "salary": "$72,500–$80,000/yr",
+      "french_tie": "Non-French company (LA28 Olympic & Paralympic Games); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "travel": "Not mentioned in the posting",
+      "why": "You'd support a portfolio of commercial partners for the Olympic Games and deliver their contracted sponsorship assets.",
+      "stretch": true,
+      "stretch_note": "Asks for at least 3 years in sports business or a related marketing environment.",
+      "section": "earlier",
+      "from_earlier": true,
+      "image": {
+        "kind": "monogram",
+        "text": "LA28",
+        "sub": "",
+        "bg": "#111111",
+        "fg": "#ffffff",
+        "spaced": true
+      }
+    },
+    {
+      "number": 102,
+      "rank": 14,
+      "title": "LN Media & Sponsorship || Regional Brand Manager",
+      "company": "Live Nation Entertainment",
+      "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Hollywood-CA-USA/LN-Media---Sponsorship----Regional-Brand-Manager_JR-94608",
+      "location": "Hollywood, CA",
+      "work_arrangement": "Regular on-site coverage at concert venues",
+      "salary": "$70,304/yr",
+      "french_tie": "Non-French company (Live Nation Entertainment); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "travel": "Travel within the Los Angeles market and surrounding areas as needed",
+      "why": "You'd be the year-round client contact for brand sponsors and oversee their concert activations, including some nights and weekends.",
+      "stretch": true,
+      "stretch_note": "Asks for 3+ years in brand or account management, client service, or similar; also expects experience coordinating event staff.",
+      "section": "earlier",
+      "from_earlier": true,
+      "image": {
+        "src": "assets/img/live-nation.png",
+        "kind": "logo",
+        "bg": "#ffffff",
+        "source": "https://www.livenation.com/ (site icon)"
+      }
+    },
+    {
+      "number": 103,
+      "rank": 15,
+      "title": "Music Partnerships Coordinator",
+      "company": "Complex NTWRK",
+      "url": "https://jobs.lever.co/Complex/e261d7a4-a909-45a8-b57f-d6b865e5c741",
+      "location": "Los Angeles, CA",
+      "work_arrangement": "On-site",
+      "salary": "$25/hr",
+      "french_tie": "Non-French company (Complex NTWRK); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "travel": "Not mentioned in the posting",
+      "why": "An entry-level coordinator role connecting artist teams, labels, and vendors on music collaborations, pop-ups, and ComplexCon. It leans toward merchandise and e-commerce.",
+      "stretch": true,
+      "stretch_note": "Mild stretch: requests Photoshop and Figma skills.",
+      "section": "earlier",
+      "from_earlier": true,
+      "image": {
+        "src": "assets/img/complex.jpg",
+        "kind": "photo",
+        "bg": "#ffffff",
+        "source": "https://www.complex.com/ (og:image)"
+      }
+    },
+    {
+      "number": 104,
+      "rank": 16,
+      "title": "Manager, Brand & Lifestyle Relations, Basketball",
+      "company": "Excel Sports Management",
+      "url": "https://job-boards.greenhouse.io/excelsportsmanagement/jobs/4766196005",
+      "location": "West Hollywood, CA",
+      "salary": "$75,000–$85,000/yr + bonus",
+      "french_tie": "Non-French company (Excel Sports Management); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "travel": "Not mentioned in the posting",
+      "why": "At a sports talent agency, you'd build relationships with fashion, technology, beverage, and other brands for basketball players.",
+      "stretch": true,
+      "stretch_note": "Asks for 3–5 years in sales or public relations and an existing network of brand contacts; prefers sports or talent experience.",
+      "section": "earlier",
+      "from_earlier": true,
+      "image": {
+        "src": "assets/img/excel-sports.png",
+        "kind": "logo",
+        "bg": "#111111",
+        "source": "https://excelsm.com/ (logo, white on dark tile)"
+      }
+    },
+    {
+      "number": 105,
+      "rank": 17,
+      "title": "Account Executive, Experiences",
+      "company": "Allied Sports",
+      "url": "https://ats.rippling.com/allied-sports/jobs/aa4969d4-bfa7-4ed4-9f46-f63efd7c0a56",
+      "location": "Los Angeles, CA (also listed: New York, NY)",
+      "work_arrangement": "Hybrid (3 days in office, Tue–Thu)",
+      "salary": "$67,000/yr",
+      "french_tie": "Non-French company (Allied Sports); included for your Dec 31 interest in LA talent account management and brand partnerships.",
+      "travel": "Approximately 30% travel to events",
+      "why": "An entry-level way into a sports and entertainment sponsorship agency (0–2 years), providing logistical and operational support across client accounts.",
+      "stretch": false,
+      "section": "earlier",
+      "from_earlier": true,
+      "image": {
+        "src": "assets/img/allied-sports.png",
+        "kind": "logo",
+        "bg": "#111111",
+        "source": "https://alliedsports.com/ (logo from social sharing image)"
+      }
+    }
+  ]
+}
